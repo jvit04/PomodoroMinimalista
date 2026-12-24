@@ -1,7 +1,7 @@
 'use strict';
 const BASE=self.registration.scope;
 const PREFIX='focus-station:'+BASE+':';
-const CACHE=PREFIX+'v3.1.1';
+const CACHE=PREFIX+'v3.1.2';
 const SHELL=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'].map(path=>new URL(path,BASE).href);
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)));
